@@ -1,0 +1,10 @@
+.env
+*.env
+outputs/
+*.pth
+*.pt
+*.tar
+*.tar.gz
+__pycache__/
+.ipynb_checkpoints/
+Eye-Disease-Final-*/
