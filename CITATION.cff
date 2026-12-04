@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Eye-level, leakage-controlled segmentation-driven ocular disease diagnosis: code, masks and eye groups"
+type: software
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+repository-code: "https://github.com/xiongdy12/eye-disease-segmentation-cv"
+keywords:
+  - semantic segmentation
+  - DeepLabV3+
+  - ophthalmology
+  - data leakage
+  - cross-validation
+authors:
+  - given-names: Tegar Arifin
+    family-names: Prasetyo
+    affiliation: Institut Teknologi Del
+    orcid: "https://orcid.org/0000-0001-8058-7961"
+    email: tegar.prasetyo@del.ac.id
+  - given-names: NAMA DEPAN
+    family-names: NAMA BELAKANG
+    affiliation: Telkom University Surabaya
+  - given-names: NAMA DEPAN
+    family-names: NAMA BELAKANG
+    affiliation: Tokyo International University
