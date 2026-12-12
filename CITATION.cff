@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
 title: "Eye-level, leakage-controlled segmentation-driven ocular disease diagnosis: code, masks and eye groups"
 type: software
-version: 1.0.0
-date-released: 2026-12-04
+version: 1.0.2
+date-released: 2026-12-12
 license: MIT
 repository-code: "https://github.com/xiongdy12/eye-disease-segmentation-cv"
 keywords:
@@ -18,9 +18,24 @@ authors:
     affiliation: Institut Teknologi Del
     orcid: "https://orcid.org/0000-0001-8058-7961"
     email: tegar.prasetyo@del.ac.id
-  - given-names: Amalia Nur
-    family-names: Alifah
-    affiliation: Telkom University Surabaya
+  - given-names: James Frans Rizky
+    family-names: Tambunan
+    affiliation: Institut Teknologi Del
+  - given-names: Nokatri
+    family-names: Sitinjak
+    affiliation: Institut Teknologi Del
+  - given-names: Vinci Gabriella
+    family-names: Baringbing
+    affiliation: Institut Teknologi Del
+  - given-names: Rudy
+    family-names: Chandra
+    affiliation: Institut Teknologi Del
+  - given-names: Bella Wahmilyana
+    family-names: Asril
+    affiliation: Institut Teknologi Del
+  - given-names: Herimanto
+    family-names: Herimanto
+    affiliation: Institut Teknologi Del
   - given-names: Yohanssen
     family-names: Pratama
     affiliation: Tokyo International University
