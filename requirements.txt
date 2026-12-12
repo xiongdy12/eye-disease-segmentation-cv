@@ -1,0 +1,11 @@
+# Environment used for the experiments (NVIDIA DGX B200, driver 590.48.01, CUDA 12.8, cuDNN 9.19.0)
+# Python 3.12.3
+torch==2.11.0
+torchvision==0.26.0
+segmentation-models-pytorch==0.6.0
+timm==1.0.30
+albumentations==2.0.8
+opencv-python==5.0.0
+numpy==2.2.6
+scikit-learn==1.9.1
+pandas==3.1.1
